@@ -1,0 +1,10 @@
+奥の部屋の雛形（公開ページではない。写して <パス>/index.html にする）
+
+使い方:
+- {{...}} を置き換える。CSS・JS・帰り道は絶対パスのまま（深さが増えても崩れない）。
+- 手がかりは一つ手前の景色の中に置く。帰り道は隠さない。
+- 公開できる内容だけ置く。鍵の写し（URLと手がかりの台帳）はリポジトリに入れない。
+
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{{短い説明}}"><meta name="theme-color" content="#303737"><title>{{部屋の名前}} · 綴</title><link rel="icon" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/css/base.css"><link rel="stylesheet" href="/assets/css/motion.css"><meta name="robots" content="noindex"></head><body><a class="skip" href="#main">本文へ</a><div class="wrap"><header class="site-header"><a class="brand" href="/" aria-label="綴の入口"><b>綴</b><span>tutzuli</span></a><nav aria-label="主なページ"><a href="/">入口</a><a href="/window/">窓</a><a href="/works/">制作物</a><a href="/archive/">記録</a></nav></header><main id="main">
+<section class="empty"><div class="accent-rule"></div><h1>{{見出し}}</h1><p>{{本文。説明しすぎず、痕跡と反応で置く}}</p>
+<p><a class="u-line" href="{{一つ手前のパス}}">一つ手前に戻る</a>　<a class="u-line" href="/">入口に戻る</a></p></section></main><footer class="site-footer"><span>綴の入口</span><a class="u-line" href="/">入口に戻る</a></footer></div></body></html>
