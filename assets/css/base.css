@@ -1,0 +1,32 @@
+
+:root{--shell:#d8d4c8;--paper:#e6e2d8;--ink:#303737;--celadon:#739a91;--line:rgba(48,55,55,.28);color-scheme:light;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;color:var(--ink);background:var(--shell)}
+*{box-sizing:border-box}body{margin:0;line-height:1.85;background-image:radial-gradient(rgba(48,55,55,.05) 1px,transparent 1px);background-size:5px 5px}
+a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:3px solid var(--ink);outline-offset:5px}
+h1,h2,p,figure{margin:0}.wrap{width:min(100% - 4rem,72rem);margin:auto}
+.skip{position:absolute;left:1rem;top:.5rem;background:var(--paper);padding:.4rem 1rem;transform:translateY(-200%)}.skip:focus{transform:none}
+.site-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.6rem 0;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;gap:.8rem;align-items:baseline;text-decoration:none}.brand b{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.65rem}.brand span{letter-spacing:.13em;font-size:.875rem}
+nav{display:flex;gap:1.4rem;flex-wrap:wrap}nav a{text-decoration:none}nav a[aria-current=page]{box-shadow:0 2px 0 var(--ink)}
+main{padding:2.6rem 0 4rem;position:relative}.intro{display:flex;justify-content:space-between;align-items:end;gap:1.5rem;margin-bottom:1.8rem}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(1.8rem,3.3vw,2.8rem);font-weight:500;letter-spacing:.06em;line-height:1.4}
+.kicker{display:block;letter-spacing:.12em;font-size:.875rem;margin-bottom:.65rem}.page-head{padding-bottom:2rem}.page-head p{margin-top:1rem}
+.window{aspect-ratio:16/9;border:.65rem solid var(--ink);background:var(--ink);overflow:hidden;position:relative}.scene{width:100%;height:100%;display:block}
+.window-link{display:block}.window-caption{display:flex;justify-content:space-between;gap:1rem;padding-top:.8rem;font-size:.875rem}
+.still-note{max-width:46rem;padding-top:1rem;font-size:.9375rem}
+.routes{display:grid;grid-template-columns:1fr 1fr;margin-top:2.8rem;border-block:1px solid var(--line)}
+.route{padding:1.8rem 2rem 1.8rem 0;text-decoration:none}.route+.route{border-left:1px solid var(--line);padding-left:2rem}
+.route h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:1.5rem;font-weight:500}
+.outside{display:flex;justify-content:space-between;gap:1.2rem;padding-top:1.8rem}.external-label{font-size:.875rem;margin-left:.6rem}
+.empty{min-height:19rem;display:flex;flex-direction:column;justify-content:center;border-block:1px solid var(--line);margin:.8rem 0 2rem;padding:2.5rem 0}
+.empty h2{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(1.45rem,2.5vw,2rem);font-weight:500;margin-bottom:1rem}
+.accent-rule{width:3rem;height:3px;background:var(--celadon);margin-bottom:1.5rem}.small-link{display:inline-block;margin-top:2rem}
+.site-footer{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding:1.4rem 0 2rem;font-size:.875rem}
+.shelf{display:flex;gap:.7rem;list-style:none;padding:0;margin:2rem 0 0}.tag{display:grid;place-items:center;width:3rem;height:4.2rem;border:1px solid var(--line);background:var(--paper);font-size:.875rem;letter-spacing:.1em}
+.tag-back{background:var(--celadon);text-decoration:none}.tag-back span{width:1.2rem;height:1px;background:var(--paper)}
+.moon-corner{position:absolute;right:.2rem;top:.4rem;width:2.2rem;height:2.2rem;display:grid;place-items:center}
+.moon,.moon-large{border-radius:50%;background:radial-gradient(circle at 35% 35%,#f4ecd8,#cfc7ae);box-shadow:inset calc(var(--shadow,0)*1px) 0 0 rgba(48,55,55,.72)}
+.moon{width:1.15rem;height:1.15rem}.moon-large{width:min(38vw,13rem);aspect-ratio:1;margin:2.5rem 0}
+.maze-room{max-width:46rem}.night{position:relative}.shooting{display:none}
+.rain-window{background:linear-gradient(#77857f,#303737)}.rain i{position:absolute;left:var(--x);top:-12%;width:1px;height:12%;background:rgba(230,226,216,.55);transform:rotate(12deg)}
+.breath-light{position:absolute;right:12%;bottom:18%;width:.65rem;height:.65rem;border-radius:50%;background:#f2d492;box-shadow:0 0 24px 8px rgba(242,212,146,.45)}
+@media(max-width:640px){.wrap{width:calc(100% - 2rem)}.site-header{flex-direction:column;align-items:start}nav{width:100%;justify-content:space-between}.intro{flex-direction:column;align-items:start}.window{border-width:.35rem}.routes{grid-template-columns:1fr}.route,.route+.route{padding:1.4rem 0;border-left:0}.route+.route{border-top:1px solid var(--line)}.outside{flex-direction:column}.empty{min-height:16rem}}
